@@ -62,7 +62,7 @@
 ## 🌐 My Products & Websites
 
 | Website | Description | Tech |
-|---------|-------------|------|=
+|---------|-------------|------|
 | 🤖 [aigiup.com](https://aigiup.com) | AI Tools & Assistance | Next.js + AI |
 | 🎨 [ui.pro.vn](https://ui.pro.vn) | UI Components & Templates | React |
 | ⚡ [pro.io.vn](https://pro.io.vn) | IoT & Automation Platform | .NET + MQTT |
